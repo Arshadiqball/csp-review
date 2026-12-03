@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "'self'",
+    "https://app.example",
+    "https://cdn.example"
+  ],
+  "used": [
+    "'self'",
+    "https://app.example"
+  ]
+}
